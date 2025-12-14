@@ -1,0 +1,55 @@
+POST  http://localhost:3000/api/usuarios
+Content-Type: application/json
+
+{
+    "email": "hamstersirio@amisvet.com",
+    "password": "5cinco"
+}
+
+###
+GET http://localhost:3000/api/usuarios/1
+
+###
+GET http://localhost:3000/api/usuarios
+
+###
+PUT http://localhost:3000/api/usuarios/2
+Content-Type: application/json
+
+{
+  "email": "actualizando@amisvet.com",
+  "password": "nuevas12345"
+}
+
+###
+DELETE http://localhost:3000/api/usuarios/3
+
+
+### Crear producto
+POST http://localhost:3000/api/productos
+Content-Type: application/json
+
+{
+  "nombre": "Alimento para cerdos",
+  "descripcion": "Paquete de 40kg",
+  "precio": 200000
+}
+
+### Obtener producto por id
+GET http://localhost:3000/api/productos/1
+
+### Obtener todos los productos
+GET http://localhost:3000/api/productos
+
+### Actualizar producto por id
+PUT http://localhost:3000/api/productos/1
+Content-Type: application/json
+
+{
+  "nombre": "Alimento para gatos premium",
+  "descripcion": "Paquete de 2kg",
+  "precio": 45000
+}
+
+### Eliminar producto por id
+DELETE http://localhost:3000/api/productos/1
